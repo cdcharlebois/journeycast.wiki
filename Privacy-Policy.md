@@ -1,1 +1,1 @@
-The Journeycast app collects and stores usernames and passwords in an encrypted database so that users can login to their accounts from any device. No other user information is collected, and absolutely no user information is, or will ever be, sold.
+The Journeycast app collects and stores your name, username, and password in an encrypted database so that users can login to their accounts from any device. No other user information is collected, and absolutely no user information is, or will ever be, sold.
